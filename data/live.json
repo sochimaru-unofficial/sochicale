@@ -90,7 +90,9 @@
       "published": "2026-11-27T17:52:12Z",
       "status": "upcoming",
       "section": "upcoming"
-    },
+    }
+  ],
+  "live": [
     {
       "id": "HIzXUesbOsQ",
       "title": "【サラダ国のトマト姫】FC 完全初見！トマト姫を救い出せ！お野菜たちの不思議な物語🍅【そちまる/戯びび】レトロゲーム/vtuber",
@@ -101,11 +103,10 @@
       "url": "https://www.youtube.com/watch?v=HIzXUesbOsQ",
       "scheduled": "2026-11-29T05:30:00Z",
       "published": "2026-11-29T04:51:28Z",
-      "status": "upcoming",
-      "section": "upcoming"
+      "status": "live",
+      "section": "live"
     }
   ],
-  "live": [],
   "completed": [
     {
       "id": "kYtkqKQb2eU",
