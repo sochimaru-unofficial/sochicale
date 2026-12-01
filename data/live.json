@@ -77,7 +77,9 @@
       "published": "2026-12-01T03:50:25.956Z",
       "status": "upcoming",
       "section": "upcoming"
-    },
+    }
+  ],
+  "live": [
     {
       "id": "qQwdBmn3IYU",
       "title": "【ポケモン青】完全初見で人生縛り！ギャンブルで技を買う女🎰【そちまる/戯びび】ポケットモンスター/vtuber",
@@ -88,11 +90,10 @@
       "url": "https://www.youtube.com/watch?v=qQwdBmn3IYU",
       "scheduled": "2026-12-01T09:00:00Z",
       "published": "2026-12-01T06:35:00Z",
-      "status": "upcoming",
-      "section": "upcoming"
+      "status": "live",
+      "section": "live"
     }
   ],
-  "live": [],
   "completed": [
     {
       "id": "kYtkqKQb2eU",
