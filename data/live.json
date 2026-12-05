@@ -90,7 +90,9 @@
       "published": "2026-12-04T17:45:50.195Z",
       "status": "upcoming",
       "section": "upcoming"
-    },
+    }
+  ],
+  "live": [
     {
       "id": "BN2q-P-zVcU",
       "title": "【#プチプラネット】ガチャを回したい！🌳#2【乙眠らむ/そちまる】",
@@ -101,11 +103,10 @@
       "url": "https://www.youtube.com/watch?v=BN2q-P-zVcU",
       "scheduled": "2026-12-05T09:00:00Z",
       "published": "2026-12-05T04:23:13Z",
-      "status": "upcoming",
-      "section": "upcoming"
+      "status": "live",
+      "section": "live"
     }
   ],
-  "live": [],
   "completed": [
     {
       "id": "kYtkqKQb2eU",
