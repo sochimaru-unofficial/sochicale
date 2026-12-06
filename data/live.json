@@ -64,7 +64,9 @@
       "published": "2026-11-24T04:17:21Z",
       "status": "upcoming",
       "section": "upcoming"
-    },
+    }
+  ],
+  "live": [
     {
       "id": "MQOZ1uYepnU",
       "title": "【サラダ国のトマト姫】FC 完全初見でクリアまで！トマト姫を救い出せ！【そちまる/戯びび】レトロゲーム/vtuber",
@@ -75,11 +77,10 @@
       "url": "https://www.youtube.com/watch?v=MQOZ1uYepnU",
       "scheduled": "2026-12-06T18:00:00Z",
       "published": "2026-12-06T17:59:18Z",
-      "status": "upcoming",
-      "section": "upcoming"
+      "status": "live",
+      "section": "live"
     }
   ],
-  "live": [],
   "completed": [
     {
       "id": "kYtkqKQb2eU",
