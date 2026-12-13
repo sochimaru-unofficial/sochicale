@@ -103,7 +103,9 @@
       "published": "2026-12-12T18:30:29.950Z",
       "status": "upcoming",
       "section": "upcoming"
-    },
+    }
+  ],
+  "live": [
     {
       "id": "GBjbarMuhSM",
       "title": "【ゴジラ】FC 完全初見！ファミコンのゴジラに挑戦！破壊と激闘の大冒険！【そちまる/戯びび】レトロゲーム/vtuber",
@@ -114,11 +116,10 @@
       "url": "https://www.youtube.com/watch?v=GBjbarMuhSM",
       "scheduled": "2026-12-13T03:00:00Z",
       "published": "2026-12-13T02:47:00Z",
-      "status": "upcoming",
-      "section": "upcoming"
+      "status": "live",
+      "section": "live"
     }
   ],
-  "live": [],
   "completed": [
     {
       "id": "kYtkqKQb2eU",
