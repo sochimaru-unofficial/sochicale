@@ -103,7 +103,9 @@
       "published": "2026-12-31T18:45:32.780Z",
       "status": "upcoming",
       "section": "upcoming"
-    },
+    }
+  ],
+  "live": [
     {
       "id": "eTljSfFKHyg",
       "title": "【第32回】謹賀新年。あけましておめでとうございます。仕事しましょう。【そちらの世界は〇〇ですか？】",
@@ -114,11 +116,10 @@
       "url": "https://www.youtube.com/watch?v=eTljSfFKHyg",
       "scheduled": "2027-01-01T14:00:00Z",
       "published": "2027-01-01T13:45:03Z",
-      "status": "upcoming",
-      "section": "upcoming"
+      "status": "live",
+      "section": "live"
     }
   ],
-  "live": [],
   "completed": [
     {
       "id": "kYtkqKQb2eU",
