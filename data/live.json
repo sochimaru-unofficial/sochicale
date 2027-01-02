@@ -103,7 +103,9 @@
       "published": "2026-12-31T18:45:32.780Z",
       "status": "upcoming",
       "section": "upcoming"
-    },
+    }
+  ],
+  "live": [
     {
       "id": "JoEl-PJ0_NI",
       "title": "【第32.5回】謹賀新年。あけましておめでとうございます。ゲームしましょう。【そちらの世界は〇〇ですか？】",
@@ -114,11 +116,10 @@
       "url": "https://www.youtube.com/watch?v=JoEl-PJ0_NI",
       "scheduled": "2027-01-02T13:30:00Z",
       "published": "2027-01-02T13:30:55Z",
-      "status": "upcoming",
-      "section": "upcoming"
+      "status": "live",
+      "section": "live"
     }
   ],
-  "live": [],
   "completed": [
     {
       "id": "kYtkqKQb2eU",
